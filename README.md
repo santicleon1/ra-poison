@@ -1,6 +1,6 @@
 # ra-poison (IPv6 RDNSS Revoker)
 
-[Docker Hub](https://docker.com<your-dockerhub-username>/ra-poison)
+[Docker Hub](https://docker.com/santicleon1/ra-poison)
 
 A lightweight (~63 MB RAM), offline-ready Alpine Linux container that neutralizes unwanted IPv6 DNS advertisements (`RDNSS`) from locked ISP routers on local networks.
 
